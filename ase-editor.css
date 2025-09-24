@@ -1,0 +1,22 @@
+/* ASE — Advanced Secret Editor styles (RTL friendly) */
+.ase-overlay{position:fixed;inset:0;background:rgba(0,0,0,0.45);z-index:2147483647;display:flex;align-items:center;justify-content:center}
+.ase-modal{width:980px;max-width:96%;max-height:90vh;background:#fff;border-radius:12px;box-shadow:0 20px 60px rgba(2,6,23,0.45);overflow:auto;padding:14px;font-family:'Cairo',sans-serif;direction:rtl}
+.ase-header{display:flex;justify-content:space-between;align-items:center;padding-bottom:8px;border-bottom:1px solid #eee}
+.ase-title{font-weight:700;font-size:18px;color:#0ea5e9}
+.ase-grid{display:grid;grid-template-columns:1fr 380px;gap:12px;padding-top:10px}
+.ase-left{padding:8px;border-radius:8px;border:1px solid #f1f5f9;background:#fff;max-height:62vh;overflow:auto}
+.ase-right{padding:10px;border-radius:8px;border:1px solid #f8fafc;background:#fbfbfd;max-height:62vh;overflow:auto}
+.ase-item{padding:8px;border-bottom:1px dashed #f0f0f0;display:flex;align-items:center;justify-content:space-between;gap:8px}
+.ase-key{font-weight:700}
+.ase-small{font-size:12px;color:#6b7280}
+.ase-fieldlabel{font-size:13px;margin-bottom:6px;color:#374151}
+.ase-input, .ase-textarea, .ase-url{width:100%;padding:8px;border:1px solid #e6eef6;border-radius:8px;font-size:14px}
+.ase-textarea{min-height:120px;resize:vertical}
+.ase-controls{display:flex;gap:8px;justify-content:flex-end;margin-top:12px}
+.ase-btn{padding:8px 12px;border-radius:8px;border:0;background:#0ea5e9;color:#fff;cursor:pointer}
+.ase-btn.ghost{background:transparent;color:#111;border:1px solid #e5e7eb}
+.ase-footer-actions{display:flex;gap:8px;justify-content:flex-end;margin-top:12px}
+.ase-product-preview{font-family:monospace;font-size:12px;background:#fff;padding:8px;border-radius:6px;border:1px solid #eee;max-height:150px;overflow:auto}
+.ase-importexport{display:flex;gap:8px;align-items:center}
+.ase-note{font-size:12px;color:#6b7280;margin-top:8px}
+@media (max-width:880px){ .ase-grid{grid-template-columns:1fr} .ase-right{order:2} }
